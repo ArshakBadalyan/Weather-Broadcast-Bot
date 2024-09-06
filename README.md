@@ -58,7 +58,7 @@ Replace the placeholders with your actual API tokens and port number.
 
 ## Tech Stack
 
-**Server:** Node, Express, Telegram Bot, Moment
+**Server:** Node, Express, Telegram Bot, MomentJS
 
 
 ## Run Locally
@@ -92,8 +92,8 @@ Start the server
 
 ## Screenshots
 
-![Screenshot from 2024-09-06 01-07-25](https://github.com/user-attachments/assets/b4391e2b-664c-409b-b61a-f4a35b46fcce)
 ![Screenshot from 2024-09-06 01-06-53](https://github.com/user-attachments/assets/946e10da-e84b-47ea-93d8-de597e97c307)
+![Screenshot from 2024-09-06 01-07-25](https://github.com/user-attachments/assets/b4391e2b-664c-409b-b61a-f4a35b46fcce)
 
  
 ## Authors
