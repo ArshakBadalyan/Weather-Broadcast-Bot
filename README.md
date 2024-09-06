@@ -1,4 +1,4 @@
-![Logo](https://w7.pngwing.com/pngs/290/868/png-transparent-weather-ios-weather-ios-weather-logo-ios-weather-application-weather-application-logo-weather-prediction-3d-icon-thumbnail.png)
+![final-image](https://github.com/user-attachments/assets/93c0df04-fbd5-4ae2-84ed-047c9e51b0db)
 
 
 # Weather-Broadcast-Bot
@@ -14,6 +14,7 @@
   Installation
   Clone the Repository
 
+
 ## Installation
 
   Install Telegram Weather Bot with npm
@@ -23,6 +24,7 @@
       cd telegram-weather-bot
       npm install 
   ```
+
     
 ## Features
 
@@ -34,8 +36,6 @@
 ## Demo
 
 
-
-
 ## Deployment
 
 To deploy this project run
@@ -45,8 +45,6 @@ To deploy this project run
 ```
  
  
-
-
 ## Environment Variables
 
 Create a .env file in the root directory of the project with the following contents:
@@ -56,9 +54,6 @@ Create a .env file in the root directory of the project with the following conte
 `VISUAL_CROSSING`=your-visual-crossing-api-key
 `PORT`=3000
 Replace the placeholders with your actual API tokens and port number.
-
-
- 
 
 
 ## Tech Stack
@@ -97,7 +92,9 @@ Start the server
 
 ## Screenshots
 
- 
+![Screenshot from 2024-09-06 01-07-25](https://github.com/user-attachments/assets/b4391e2b-664c-409b-b61a-f4a35b46fcce)
+![Screenshot from 2024-09-06 01-06-53](https://github.com/user-attachments/assets/946e10da-e84b-47ea-93d8-de597e97c307)
+
  
 ## Authors
 
